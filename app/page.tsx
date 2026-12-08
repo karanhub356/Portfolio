@@ -80,7 +80,7 @@ const PROJECTS = [
 const SKILLS: [string, string[]][] = [
   ["Languages", ["Python", "Java", "SQL", "JavaScript"]],
   ["ML & Explainability", ["scikit-learn", "pandas", "NumPy", "SHAP", "LIME", "DiCE", "SBERT"]],
-  ["Web & Data", ["React", "Streamlit", "SQLite", "Power BI (learning)"]],
+  ["Web & Data", ["React", "Streamlit", "SQLite", "Power BI"]],
   ["Fundamentals", ["DSA", "OOP", "Design Patterns", "DBMS", "Git"]],
 ];
 
@@ -334,7 +334,7 @@ export default function Portfolio() {
             </nav>
           )}
           <a
-            href="/resume.pdf"
+            href="/Karan_cv0605.pdf"
             target="_blank"
             rel="noreferrer"
             className="px-3 py-1.5 rounded-lg bg-white/[0.06] border border-white/10 text-white hover:border-[#00F0FF]/50 hover:text-[#00F0FF] transition-all flex items-center gap-1.5 hidden md:flex"
@@ -388,7 +388,7 @@ export default function Portfolio() {
                 <Terminal className="w-4 h-4" /> View projects
               </a>
               <a
-                href="/resume.pdf"
+                href="/Karan_cv0605.pdf"
                 target="_blank"
                 rel="noreferrer"
                 className={`${GLASS} px-7 py-3.5 rounded-xl text-white hover:border-[#00F0FF] hover:text-[#00F0FF] transition-all hover:scale-[1.02] flex items-center gap-2`}
@@ -670,9 +670,9 @@ export default function Portfolio() {
             <a href={LINKS.github} target="_blank" rel="noreferrer" className="hover:text-[#00F0FF] transition-colors">
               GitHub
             </a>
-            <a href={`mailto:${LINKS.email}`} className="hover:text-[#00F0FF] transition-colors">
-              Email
-            </a>
+            <a href={LINKS.email} className="hover:text-[#00F0FF] transition-colors">
+  Email
+</a>
             <a href="#hero" className="text-[#94A3B8] hover:text-white transition-colors">
               Back to top ↑
             </a>
