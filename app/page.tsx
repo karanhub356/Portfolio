@@ -94,22 +94,22 @@ const CERTS = [
 
 const TIMELINE = [
   {
-    when: "2026",
+    when: "Jul – Oct 2026",
+    color: "#10B981",
+    title: "Data Analytics Training — Sprouts Knowledge Solutions",
+    body: "Completed a structured data analytics program covering Python, SQL, and Power BI—focused on data cleaning, querying, relational data modeling, and interactive dashboard building.",
+  },
+  {
+    when: "Aug 2023 – Mar 2026",
     color: "#00F0FF",
-    title: "B.Tech Graduate & Cloud AI Credentials",
-    body: "Graduated in AI & Data Science. Built explainable ML and NLP pipelines alongside Google Cloud Gen AI Leader and Anthropic MCP certifications.",
+    title: "B.Tech in Artificial Intelligence & Data Science — SKCET",
+    body: "Graduated with 7.67 CGPA. Built end-to-end ML pipelines with SHAP/LIME & DiCE explainability, semantic NLP tools, and OOP/SQLite backend systems alongside Google & Anthropic certifications.",
   },
   {
-    when: "Jun – Jul 2024",
+    when: "Jan 2023",
     color: "#A855F7",
-    title: "Data Science & Analytics Intern, Coimbatore Institute of Technology",
-    body: "Applied preprocessing, exploratory data analysis and predictive modelling on structured datasets using Python and pandas.",
-  },
-  {
-    when: "2022 – 2026",
-    color: "#EC4899",
-    title: "B.Tech, Artificial Intelligence & Data Science",
-    body: "Sri Krishna College of Engineering and Technology (SKCET), Coimbatore.",
+    title: "Diploma in Mechanical Engineering (Sandwich) — CIT Sandwich Polytechnic College",
+    body: "Completed Diploma in Coimbatore with 92% aggregate, building a strong analytical and systems-engineering foundation prior to transitioning into AI & Data Science.",
   },
 ];
 
@@ -512,9 +512,9 @@ export default function Portfolio() {
                 </div>
                 {[
                   ["Name", "Karan M"],
-                  ["Education", "B.Tech AI & Data Science, SKCET (2026)"],
-                  ["Core Focus", "Explainable ML (XAI), NLP & Backend Systems"],
-                  ["Credentials", "Google Cloud Gen AI Leader · Anthropic MCP"],
+                  ["Education", "B.Tech AI & Data Science, SKCET (7.67 CGPA)"],
+                  ["Recent Training", "Data Analytics (Python, SQL, Power BI) · Sprouts"],
+                  ["Certifications", "Google AI & Prompting Essentials · Anthropic MCP & AI Fluency"],
                 ].map(([k, v]) => (
                   <div key={k}>
                     <div className="text-[#8B8B98] mb-1">{k}</div>
